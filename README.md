@@ -13,13 +13,6 @@ Sefflex olarak da bilinirim. Amatör bir oyun geliştiricisiyim. Oyunlar ve prog
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Sefflex_)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/cina_r_21/)
 
-## Projeler
-
-| Proje        | Açıklama           |
-|--------------|--------------------|
-| Proje 1      | Proje açıklaması 1 |
-| Proje 2      | Proje açıklaması 2 |
-| Proje 3      | Proje açıklaması 3 |
 
 ## İletişim
 - E-Posta: 21doruksari21@gmail.com
@@ -30,4 +23,4 @@ Sefflex olarak da bilinirim. Amatör bir oyun geliştiricisiyim. Oyunlar ve prog
 - Unreal Engine
 - Blander (Animasyon Motoru)
 - Python
-- KdenLive
+- c#
