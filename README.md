@@ -1,11 +1,17 @@
 # Merhaba, Ben Rahmi Çınar SARİ
 
 
-🎮 Oyun Geliştirici | 🎬 Video Editörü 
+🎮 Yazılım Geliştirici | 🎬 Video Editörü 
 
 ## Hakkımda
 
-Sefflex olarak da bilinirim. Amatör bir oyun geliştiricisiyim. Oyunlar ve programlama dünyasına olan tutkumla kendi projelerimi geliştirmeye çalışıyorum. Unreal Engine oyun motoru ve Python programlama dili üzerinde deneyim sahibiyim. Aynı zamanda oyun tasarımı, grafikerlik ve kullanıcı deneyimi konularına da ilgiliyim. Yaratıcı fikirleri hayata geçirmek için çalışmalar yapıyorum ve sürekli olarak kendimi geliştirmek için yeni şeyler öğreniyorum. Projelerimi burada yayınlayarak geliştirme sürecindeki ilerlemelerimi ve tecrübelerimi paylaşıyorum.
+Yazılım geliştirme, proje yönetimi ve teknoloji üretimi alanlarında aktif olarak çalışan, çok yönlü bir geliştiriciyim. Farklı ölçeklerdeki projelerde ekip liderliği, planlama, kullanıcı arayüzü tasarımı ve ürün geliştirme süreçlerinde görev alıyorum. Hedefim; teknik bilgiyle stratejik düşünmeyi birleştirerek yenilikçi ve sürdürülebilir teknoloji projeleri üretmek.
+BatTech İHA Takımı’nda Proje Kaptanı olarak hibrit çalışma modeliyle otonom sistemler, kontrol yazılımları ve kullanıcı arayüzü tasarımı üzerine çalışıyorum. Takımın proje planlama, geliştirme ve görsel arayüz süreçlerini yönetiyorum.
+GençTek Gaziantep Temsilcisi olarak, bölgedeki teknoloji ekosisteminin gelişimine katkıda bulunuyor, gençlerle yenilikçi fikirleri hayata geçiren etkinlik ve organizasyonlar düzenliyorum.
+çizgiarsiv.com’un kurucusu olarak Türkiye’nin en büyük çevrimiçi çizgi roman arşiv sitesini kurup sürdürülebilir hale getirdim. Bu proje, hem dijital içerik yönetimi hem de kullanıcı trafiği optimizasyonu açısından deneyim kazandırdı.
+Kendi şirketim olan Sefflex çatısı altında web tabanlı çözümler geliştiriyor, proje planlama, teknik mimari tasarımı ve ürün yönetimi süreçlerini koordine ediyorum.
+NASA Space Apps Challenge 2025 Gaziantep birinciliğiyle ödüllendirildim. Bunun yanında YetGen x Doping Hafıza “Competencies and Skills in the Digital Age” programını tamamlayarak dijital dönüşüm ve liderlik becerilerimi güçlendirdim.
+Odaklandığım alanlar arasında yazılım geliştirme, proje yönetimi, kullanıcı arayüzü tasarımı, web teknolojileri, drone sistemleri ve yapay zekâ uygulamaları yer alıyor.
 
 ## Sosyal Medya
 
@@ -24,3 +30,4 @@ Sefflex olarak da bilinirim. Amatör bir oyun geliştiricisiyim. Oyunlar ve prog
 - Blander (Animasyon Motoru)
 - Python
 - c#
+- c ++
