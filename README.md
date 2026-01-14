@@ -15,8 +15,8 @@
 
 ## Dil ve Araçlar
 
-- Unreal Engine
+- Flutter (Dart)
 - Blander (Animasyon Motoru)
 - Python
 - c#
-- c ++
+- HTML/CSS
