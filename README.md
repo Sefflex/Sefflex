@@ -1,4 +1,4 @@
-<h1 align="center">Rahmi Çınar Sarı — <a href="https://github.com/Sefflex">@Sefflex</a></h1>
+<h1 align="center">Rahmi Çınar Sari — <a href="https://github.com/Sefflex">@Sefflex</a></h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=00E5FF&center=true&vCenter=true&width=480&lines=Yaz%C4%B1l%C4%B1m+Geli%C5%9Ftirici;Flutter+%E2%80%A2+Python+%E2%80%A2+C%23+%E2%80%A2+TypeScript" />
