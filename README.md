@@ -1,22 +1,41 @@
-# Merhaba, Ben Rahmi Çınar SARİ
+<h1 align="center">Rahmi Çınar Sarı — <a href="https://github.com/Sefflex">@Sefflex</a></h1>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=00E5FF&center=true&vCenter=true&width=480&lines=Yaz%C4%B1l%C4%B1m+Geli%C5%9Ftirici;Flutter+%E2%80%A2+Python+%E2%80%A2+C%23+%E2%80%A2+TypeScript" />
+</p>
 
-🎮 Yazılım Geliştirici |
+<table>
+<tr>
+<td width="42%" valign="top">
 
-## Sosyal Medya
+### Hakkımda
+Düz yazılımcı.
 
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@sefflex)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/cina_r_21/)
+<p align="center">
+  <img src="https://media.giphy.com/media/ClfrdDtALSEog/giphy.gif" width="80" alt="Sonic" />
+</p>
 
+<img src="https://skillicons.dev/icons?i=flutter,dart,py,cs,ts,html,css&perline=4" />
 
-## İletişim
-- E-Posta: 21doruksari21@gmail.com
-- Discord: w.xy
+</td>
+<td width="58%" valign="top">
 
-## Dil ve Araçlar
+### Öne Çıkan Projeler
 
-- Flutter (Dart)
-- Blander (Animasyon Motoru)
-- Python
-- c#
-- HTML/CSS
+* **[GameTranslator](https://github.com/Sefflex/GameTranslator)**
+  PS5, Xbox ve PC oyunları için 0 ms gecikmeli canlı Türkçe altyazı ve ikinci ekran sistemi.
+* **[ComicEditor](https://github.com/Sefflex/ComicEditor)**
+  Çizgi roman çevirmenleri için OCR, inpainting ve otomatik dizgi destekli AI editör.
+* **[Diyalog](https://github.com/y4gizbey/diyalog)**
+  Bulut ve API anahtarı gerektirmeden tamamen yerel çalışan, Ollama tabanlı açık kaynak sohbet yapay zekâsı altyapısı.
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="mailto:rahmi@triyo.tr">rahmi@triyo.tr</a> · Discord: <code>w.xy</code> ·
+  <a href="https://www.youtube.com/@sefflex">YouTube</a> ·
+  <a href="https://www.instagram.com/rahmicinar_">Instagram</a> ·
+  <a href="https://x.com/Sefflex_">X</a>
+</p>
